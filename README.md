@@ -8,6 +8,9 @@ Ce projet personnel a pour objectif de découvrir et de comprendre
 le fonctionnement des agents IA, de la gestion de la mémoire
 à l'intégration de modèles de langage locaux.
 
+<img width="1499" height="863" alt="Capture d’écran 2026-12-26 à 18 25 59" src="https://github.com/user-attachments/assets/1c28542d-43c0-4cfb-8138-cb59955d567d" />
+
+
 ## Fonctionnalités
 
 - Interface web personnalisée.
@@ -147,3 +150,13 @@ l'exactitude des calculs.
 Projet personnel développé par Iliana Kouadria,
 étudiante en école d'ingénieurs informatique au CESI de Lyon,
 intéressée par la Data Science et l'intelligence artificielle.
+
+## Exemple d'utilisation 
+
+<img width="1499" height="863" alt="Capture d’écran 2026-12-26 à 18 27 45" src="https://github.com/user-attachments/assets/2dd330dc-8b6a-4455-a1ef-5f26b840ee9c" />
+
+<img width="1499" height="863" alt="Capture d’écran 2026-12-26 à 18 28 29" src="https://github.com/user-attachments/assets/9c02e09c-4a5f-4d3e-ae3c-011fae76f39c" />
+
+<img width="1499" height="863" alt="Capture d’écran 2026-12-26 à 18 28 13" src="https://github.com/user-attachments/assets/709f0e64-dfbb-4eee-af4e-bd15c135c79e" />
+
+
