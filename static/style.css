@@ -1,0 +1,237 @@
+/* VARIABLES ET COULEURS */
+
+:root {
+    --background: #FFF5FA;
+    --surface: #FFFFFF;
+    --primary: #DB2777;
+    --accent: #FCE7F3;
+    --text: #39232F;
+}
+
+/* STYLE GÉNÉRAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
+/* EN-TÊTE ET LOGO */
+
+header {
+    background-color: var(--surface);
+    padding: 20px;
+    border-bottom: 1px solid var(--accent);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 42px;
+    height: 42px;
+    background-color: var(--primary);
+    color: white;
+    font-size: 30px;
+    border-radius: 12px;
+}
+
+header h1 {
+    color: var(--primary);
+    margin: 0;
+    font-size: 28px;
+}
+
+/* CONTENU PRINCIPAL */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* ZONE DE CONVERSATION */
+
+#chat-messages {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--surface);
+    border-radius: 20px;
+    height: 60vh;
+    padding: 20px;
+    overflow-y: auto;
+    border: 1px solid var(--accent);
+}
+
+/* BULLES DE CONVERSATION */
+
+.user-message,
+.assistant-message {
+    padding: 12px 18px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    max-width: 80%;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    flex-shrink: 0;
+}
+
+.user-message {
+    background-color: var(--primary);
+    color: white;
+    align-self: flex-end;
+}
+
+.assistant-message {
+    position: relative;
+    background-color: var(--accent);
+    color: var(--text);
+    align-self: flex-start;
+    margin-left: 42px;
+}
+
+/* AVATAR DE PINKY */
+
+.assistant-message::before {
+    content: "✿";
+    position: absolute;
+    left: -42px;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    color: var(--primary);
+    font-size: 22px;
+}
+
+/* ZONE DE SAISIE */
+
+.input-container {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--surface);
+    border: 1px solid #EAB8D0;
+    border-radius: 20px;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+#user-input {
+    width: 100%;
+    min-height: 60px;
+    resize: none;
+    padding: 10px;
+    border: none;
+    border-radius: 12px;
+    background-color: transparent;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 16px;
+    outline-color: var(--primary);
+}
+
+.input-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* BOUTON D'ENVOI */
+
+#send-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 25px;
+    transition: background-color 0.2s;
+}
+
+#send-button:hover {
+    background-color: #BE185D;
+}
+/* MISE EN FORME DU MARKDOWN */
+
+.markdown-content {
+    white-space: normal;
+    line-height: 1.7;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4,
+.markdown-content h5,
+.markdown-content h6 {
+    color: var(--primary);
+    margin: 15px 0 8px;
+}
+
+.markdown-content p {
+    margin: 8px 0;
+}
+
+.markdown-content strong {
+    font-weight: bold;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+    padding-left: 25px;
+}
+
+.markdown-content code {
+    background-color: var(--surface);
+    padding: 3px 6px;
+    border-radius: 5px;
+    font-family: monospace;
+}
+
+.markdown-content pre {
+    background-color: var(--surface);
+    padding: 15px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.markdown-content pre code {
+    padding: 0;
+}
+
+.markdown-content > :first-child {
+    margin-top: 0;
+}
+
+.markdown-content > :last-child {
+    margin-bottom: 0;
+}
+
+/* FORMULES MATHÉMATIQUES */
+
+.katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 0;
+}
